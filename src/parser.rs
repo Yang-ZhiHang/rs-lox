@@ -54,11 +54,11 @@ pub struct Context {
     func_obj_idx: ObjIndex,
     /// The current function type.
     func_type: FunctionType,
-    /// Stack array stores local variables.
+    /// The private stack for storing locals.
     locals: [Option<Local>; MAX_LOCAL_SIZE],
     /// Amount of local variables.
     local_count: usize,
-    /// Stack array stores upvalues.
+    /// The private stack for storing upvalues.
     upvalues: [Option<Upvalue>; MAX_LOCAL_SIZE],
     /// The depth of current code block.
     scope_depth: usize,
